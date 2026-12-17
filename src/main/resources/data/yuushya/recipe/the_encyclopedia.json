@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:shimmering_pearl",
+    "yuushya:floating_bloom",
+    "yuushya:sprouting_dirt",
+    "yuushya:sparking_flame",
+    "yuushya:everlasting_wood"
+  ],
+  "result": {
+    "id": "yuushya:the_encyclopedia",
+    "count": 16
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BS#",
+    "SXS",
+    "#SB"
+  ],
+  "key": {
+    "B": "minecraft:dried_kelp_block",
+    "#": "minecraft:bone_block",
+    "X": "minecraft:book",
+    "S": "#minecraft:logs"
+  },
+  "result": {
+    "id": "yuushya:everlasting_wood",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "yuushya:cube_0",
+  "result": {
+    "id": "yuushya:cube_9",
+    "count": 1
+  }
+}

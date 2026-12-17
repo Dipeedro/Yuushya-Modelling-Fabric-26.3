@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:orange_dye"
+  ],
+  "result": {
+    "id": "yuushya:slot_trans_item",
+    "count": 1
+  }
+}

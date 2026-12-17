@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:arrow"
+  ],
+  "result": {
+    "id": "yuushya:engrave_item",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:cyan_dye"
+  ],
+  "result": {
+    "id": "yuushya:scale_trans_item",
+    "count": 1
+  }
+}

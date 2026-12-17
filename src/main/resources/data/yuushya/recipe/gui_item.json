@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:diamond"
+  ],
+  "result": {
+    "id": "yuushya:gui_item",
+    "count": 1
+  }
+}

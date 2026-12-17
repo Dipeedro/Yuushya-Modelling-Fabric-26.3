@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "yuushya_modelling",
+  "version": "${version}",
+  "name": "Yuushya Modelling (Fabric port)",
+  "description": "Added several tools to move, rotate or resize blocks like doing 3D modelling. Unofficial Fabric port of Yuushya Modelling 2.4.2.",
+  "authors": [
+    "Coco",
+    "Xiao2 or XiLaiTL",
+    "SQwatermark",
+    "XieZai",
+    "Hikari",
+    "LD_Anvil",
+    "Little Panda",
+    "Crystal1921"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.yuushya.modelling.fabric.YuushyaFabric"
+    ],
+    "client": [
+      "com.yuushya.modelling.fabric.YuushyaClientFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "accessWidener": "yuushya_modelling.accesswidener",
+  "mixins": [
+    "yuushya_modelling.mixins.json",
+    "yuushya_modelling.compat.mixins.json"
+  ],
+  "icon": "pack.png"
+}

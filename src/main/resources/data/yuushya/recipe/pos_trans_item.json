@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:piston"
+  ],
+  "result": {
+    "id": "yuushya:pos_trans_item",
+    "count": 1
+  }
+}

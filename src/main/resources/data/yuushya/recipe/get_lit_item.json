@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:torch"
+  ],
+  "result": {
+    "id": "yuushya:get_lit_item",
+    "count": 1
+  }
+}

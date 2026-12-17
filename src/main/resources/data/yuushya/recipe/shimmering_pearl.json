@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BS#",
+    "SXS",
+    "#SB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "#": "minecraft:blaze_powder",
+    "X": "minecraft:gold_block",
+    "S": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "yuushya:shimmering_pearl",
+    "count": 1
+  }
+}

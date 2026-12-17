@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BS#",
+    "SXS",
+    "#SB"
+  ],
+  "key": {
+    "B": "minecraft:clay",
+    "#": "minecraft:lapis_block",
+    "X": "minecraft:poppy",
+    "S": "minecraft:snowball"
+  },
+  "result": {
+    "id": "yuushya:floating_bloom",
+    "count": 1
+  }
+}

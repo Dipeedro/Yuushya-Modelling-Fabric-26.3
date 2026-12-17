@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BS#",
+    "SXS",
+    "#SB"
+  ],
+  "key": {
+    "B": "minecraft:stick",
+    "#": "yuushya:showblock",
+    "X": "minecraft:iron_nugget",
+    "S": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "yuushya:destroy_item",
+    "count": 1
+  }
+}

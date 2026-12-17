@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:yellow_dye"
+  ],
+  "result": {
+    "id": "yuushya:move_transformdata_item",
+    "count": 1
+  }
+}

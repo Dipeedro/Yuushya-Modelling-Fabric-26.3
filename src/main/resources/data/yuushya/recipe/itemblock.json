@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:quartz",
+    "minecraft:wheat",
+    "minecraft:kelp"
+  ],
+  "result": {
+    "id": "yuushya:itemblock",
+    "count": 8
+  }
+}

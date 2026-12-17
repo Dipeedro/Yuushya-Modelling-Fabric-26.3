@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "package": "com.yuushya.modelling.mixin",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "BlockBehaviourMixin"
+  ],
+  "client": [
+    "GameRendererMixin",
+    "LevelExtractorMixin",
+    "LevelRendererMixin",
+    "MinecraftMixin"
+  ]
+}

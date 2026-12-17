@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "yuushya:the_encyclopedia",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "yuushya:get_blockstate_item",
+    "count": 1
+  }
+}

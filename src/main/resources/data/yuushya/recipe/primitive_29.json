@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "yuushya:cube_0",
+  "result": {
+    "id": "yuushya:circle_hollow_1",
+    "count": 1
+  }
+}

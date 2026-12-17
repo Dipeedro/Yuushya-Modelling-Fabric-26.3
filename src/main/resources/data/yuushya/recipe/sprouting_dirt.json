@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BS#",
+    "SXS",
+    "#SB"
+  ],
+  "key": {
+    "B": "minecraft:oak_leaves",
+    "#": "minecraft:birch_leaves",
+    "X": "minecraft:apple",
+    "S": "minecraft:dirt"
+  },
+  "result": {
+    "id": "yuushya:sprouting_dirt",
+    "count": 1
+  }
+}

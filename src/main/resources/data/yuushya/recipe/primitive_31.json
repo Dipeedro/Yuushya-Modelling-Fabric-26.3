@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:gold_nugget",
+    "minecraft:wheat",
+    "minecraft:kelp"
+  ],
+  "result": {
+    "id": "yuushya:cube_0",
+    "count": 8
+  }
+}
